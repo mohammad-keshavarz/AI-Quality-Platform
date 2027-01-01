@@ -1,0 +1,99 @@
+{
+  "fixture_id": "PDF-F1",
+  "format": "PDF",
+  "style": "straightforward text and heading structure",
+  "file": "fixtures/PDF-F1.pdf",
+  "sha256": "4583c9eb29e39b4c65f54d38f0517de1a3fb4673a7f852586c79d793d35367f1",
+  "provenance": "Synthetic fixture authored for this spike. No personal, customer, or confidential data.",
+  "expected_pages": 1,
+  "expected_headings": [
+    {
+      "level": 1,
+      "text": "Fixture One - Straightforward Document",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "text": "1. Purpose",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "text": "2. Scope",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "text": "3. Out of Scope",
+      "page": 1
+    }
+  ],
+  "expected_paragraphs": [
+    {
+      "text": "This fixture validates basic text and heading extraction for the quality platform.",
+      "heading_path": "1. Purpose",
+      "page": 1
+    },
+    {
+      "text": "The scope includes requirement statements and business rules for a sample checkout flow.",
+      "heading_path": "2. Scope",
+      "page": 1
+    },
+    {
+      "text": "Production deployment and live application discovery are out of scope for this fixture.",
+      "heading_path": "3. Out of Scope",
+      "page": 1
+    },
+    {
+      "text": "End of straightforward fixture.",
+      "heading_path": "3. Out of Scope",
+      "page": 1
+    }
+  ],
+  "expected_tables": [],
+  "critical_locators": [
+    {
+      "type": "heading",
+      "expected_page": 1,
+      "expected_text": "Fixture One - Straightforward Document"
+    },
+    {
+      "type": "heading",
+      "expected_page": 1,
+      "expected_text": "1. Purpose"
+    },
+    {
+      "type": "heading",
+      "expected_page": 1,
+      "expected_text": "2. Scope"
+    },
+    {
+      "type": "heading",
+      "expected_page": 1,
+      "expected_text": "3. Out of Scope"
+    },
+    {
+      "type": "paragraph",
+      "expected_page": 1,
+      "expected_text": "This fixture validates basic text and heading extraction for the quality platform."
+    },
+    {
+      "type": "paragraph",
+      "expected_page": 1,
+      "expected_text": "The scope includes requirement statements and business rules for a sample checkout flow."
+    },
+    {
+      "type": "paragraph",
+      "expected_page": 1,
+      "expected_text": "Production deployment and live application discovery are out of scope for this fixture."
+    },
+    {
+      "type": "paragraph",
+      "expected_page": 1,
+      "expected_text": "End of straightforward fixture."
+    }
+  ],
+  "non_critical_locators": [],
+  "locator_sampling_note": "All locators are classified critical and checked exhaustively. No non-critical sampling is used.",
+  "unsupported_expectation": "None."
+}

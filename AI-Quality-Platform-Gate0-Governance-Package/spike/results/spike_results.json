@@ -1,0 +1,1104 @@
+{
+  "spike_id": "PS-SPIKE-001",
+  "executed_at": "2026-12-31",
+  "tools": {
+    "python": "Python 3.14.4",
+    "python_docx": "1.2.0",
+    "pdftotext": "pdftotext version 26.01.0"
+  },
+  "pdf_table_method": "pdftotext -layout plus layout-aware column-slicing and wrapped-cell continuation-line joining. An initial naive single-line check failed on wrapped table cells; this layout-aware step was added after that finding while the manifests and rubric stayed frozen.",
+  "pre_registration_integrity": {
+    "ok": true,
+    "notes": []
+  },
+  "fixtures": {
+    "DOCX-F1": {
+      "format": "DOCX",
+      "style": "straightforward text and heading structure",
+      "file": "fixtures/DOCX-F1.docx",
+      "result": {
+        "locator_results": [
+          {
+            "type": "heading",
+            "expected_text": "Fixture One - Straightforward Document",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "1. Purpose",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "2. Scope",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "3. Out of Scope",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "This fixture validates basic text and heading extraction for the quality platform.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "The scope includes requirement statements and business rules for a sample checkout flow.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Production deployment and live application discovery are out of scope for this fixture.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "End of straightforward fixture.",
+            "matched": true
+          }
+        ],
+        "critical_total": 8,
+        "critical_matched": 8,
+        "critical_ok": true,
+        "headings_ok": true,
+        "tables_ok": true,
+        "partial_ok": true,
+        "images_detected": 0,
+        "repeatability_ok": true,
+        "structure_ok": true,
+        "fixture_pass": true
+      },
+      "extraction_snapshot": {
+        "headings": [
+          {
+            "level": 1,
+            "text": "Fixture One - Straightforward Document",
+            "block_index": 0
+          },
+          {
+            "level": 2,
+            "text": "1. Purpose",
+            "block_index": 1
+          },
+          {
+            "level": 2,
+            "text": "2. Scope",
+            "block_index": 3
+          },
+          {
+            "level": 2,
+            "text": "3. Out of Scope",
+            "block_index": 5
+          }
+        ],
+        "paragraphs": [
+          {
+            "text": "This fixture validates basic text and heading extraction for the quality platform.",
+            "heading_path": "1. Purpose",
+            "block_index": 2
+          },
+          {
+            "text": "The scope includes requirement statements and business rules for a sample checkout flow.",
+            "heading_path": "2. Scope",
+            "block_index": 4
+          },
+          {
+            "text": "Production deployment and live application discovery are out of scope for this fixture.",
+            "heading_path": "3. Out of Scope",
+            "block_index": 6
+          },
+          {
+            "text": "End of straightforward fixture.",
+            "heading_path": "3. Out of Scope",
+            "block_index": 7
+          }
+        ],
+        "tables": [],
+        "images": []
+      }
+    },
+    "DOCX-F2": {
+      "format": "DOCX",
+      "style": "tables and structured content",
+      "file": "fixtures/DOCX-F2.docx",
+      "result": {
+        "locator_results": [
+          {
+            "type": "heading",
+            "expected_text": "Fixture Two - Structured Content",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "1. Overview",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "This fixture contains a table of requirements and expected handling.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Table content must be extracted without losing row association.",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "Requirement ID",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "Description",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "Priority",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "REQ-001",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "User can add an item to the cart",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "High",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "REQ-002",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "User can remove an item from the cart",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "Medium",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "REQ-003",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "User can view the cart total",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_text": "High",
+            "matched": true
+          }
+        ],
+        "critical_total": 16,
+        "critical_matched": 16,
+        "critical_ok": true,
+        "headings_ok": true,
+        "tables_ok": true,
+        "partial_ok": true,
+        "images_detected": 0,
+        "repeatability_ok": true,
+        "structure_ok": true,
+        "fixture_pass": true
+      },
+      "extraction_snapshot": {
+        "headings": [
+          {
+            "level": 1,
+            "text": "Fixture Two - Structured Content",
+            "block_index": 0
+          },
+          {
+            "level": 2,
+            "text": "1. Overview",
+            "block_index": 1
+          }
+        ],
+        "paragraphs": [
+          {
+            "text": "This fixture contains a table of requirements and expected handling.",
+            "heading_path": "1. Overview",
+            "block_index": 2
+          },
+          {
+            "text": "Table content must be extracted without losing row association.",
+            "heading_path": "1. Overview",
+            "block_index": 4
+          }
+        ],
+        "tables": [
+          {
+            "heading_path": "1. Overview",
+            "rows": [
+              [
+                "Requirement ID",
+                "Description",
+                "Priority"
+              ],
+              [
+                "REQ-001",
+                "User can add an item to the cart",
+                "High"
+              ],
+              [
+                "REQ-002",
+                "User can remove an item from the cart",
+                "Medium"
+              ],
+              [
+                "REQ-003",
+                "User can view the cart total",
+                "High"
+              ]
+            ],
+            "block_index": 3
+          }
+        ],
+        "images": []
+      }
+    },
+    "DOCX-F3": {
+      "format": "DOCX",
+      "style": "longer multi-section document",
+      "file": "fixtures/DOCX-F3.docx",
+      "result": {
+        "locator_results": [
+          {
+            "type": "heading",
+            "expected_text": "Fixture Three - Multi-Section Document",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "1. Section One",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "2. Section Two",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "3. Section Three",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "4. Section Four",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "5. Section Five",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "6. Section Six",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "7. Section Seven",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "8. Section Eight",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section one paragraph one describes the first multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section one paragraph two records the expected source location behavior.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section two paragraph one describes the second multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section two paragraph two records the review independence context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section three paragraph one describes the third multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section three paragraph two records the traceability relationship context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section four paragraph one describes the fourth multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section four paragraph two records the coverage denominator context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section five paragraph one describes the fifth multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section five paragraph two records the risk treatment context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section six paragraph one describes the sixth multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section six paragraph two records the evidence locator context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section seven paragraph one describes the seventh multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section seven paragraph two records the version context distinction.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section eight paragraph one describes the eighth multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Section eight paragraph two records the partial state handling context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "End of multi-section fixture.",
+            "matched": true
+          }
+        ],
+        "critical_total": 26,
+        "critical_matched": 26,
+        "critical_ok": true,
+        "headings_ok": true,
+        "tables_ok": true,
+        "partial_ok": true,
+        "images_detected": 0,
+        "repeatability_ok": true,
+        "structure_ok": true,
+        "fixture_pass": true
+      },
+      "extraction_snapshot": {
+        "headings": [
+          {
+            "level": 1,
+            "text": "Fixture Three - Multi-Section Document",
+            "block_index": 0
+          },
+          {
+            "level": 2,
+            "text": "1. Section One",
+            "block_index": 1
+          },
+          {
+            "level": 2,
+            "text": "2. Section Two",
+            "block_index": 4
+          },
+          {
+            "level": 2,
+            "text": "3. Section Three",
+            "block_index": 7
+          },
+          {
+            "level": 2,
+            "text": "4. Section Four",
+            "block_index": 10
+          },
+          {
+            "level": 2,
+            "text": "5. Section Five",
+            "block_index": 14
+          },
+          {
+            "level": 2,
+            "text": "6. Section Six",
+            "block_index": 17
+          },
+          {
+            "level": 2,
+            "text": "7. Section Seven",
+            "block_index": 20
+          },
+          {
+            "level": 2,
+            "text": "8. Section Eight",
+            "block_index": 23
+          }
+        ],
+        "paragraphs": [
+          {
+            "text": "Section one paragraph one describes the first multi-section requirement.",
+            "heading_path": "1. Section One",
+            "block_index": 2
+          },
+          {
+            "text": "Section one paragraph two records the expected source location behavior.",
+            "heading_path": "1. Section One",
+            "block_index": 3
+          },
+          {
+            "text": "Section two paragraph one describes the second multi-section requirement.",
+            "heading_path": "2. Section Two",
+            "block_index": 5
+          },
+          {
+            "text": "Section two paragraph two records the review independence context.",
+            "heading_path": "2. Section Two",
+            "block_index": 6
+          },
+          {
+            "text": "Section three paragraph one describes the third multi-section requirement.",
+            "heading_path": "3. Section Three",
+            "block_index": 8
+          },
+          {
+            "text": "Section three paragraph two records the traceability relationship context.",
+            "heading_path": "3. Section Three",
+            "block_index": 9
+          },
+          {
+            "text": "Section four paragraph one describes the fourth multi-section requirement.",
+            "heading_path": "4. Section Four",
+            "block_index": 11
+          },
+          {
+            "text": "Section four paragraph two records the coverage denominator context.",
+            "heading_path": "4. Section Four",
+            "block_index": 12
+          },
+          {
+            "text": "Section five paragraph one describes the fifth multi-section requirement.",
+            "heading_path": "5. Section Five",
+            "block_index": 15
+          },
+          {
+            "text": "Section five paragraph two records the risk treatment context.",
+            "heading_path": "5. Section Five",
+            "block_index": 16
+          },
+          {
+            "text": "Section six paragraph one describes the sixth multi-section requirement.",
+            "heading_path": "6. Section Six",
+            "block_index": 18
+          },
+          {
+            "text": "Section six paragraph two records the evidence locator context.",
+            "heading_path": "6. Section Six",
+            "block_index": 19
+          },
+          {
+            "text": "Section seven paragraph one describes the seventh multi-section requirement.",
+            "heading_path": "7. Section Seven",
+            "block_index": 21
+          },
+          {
+            "text": "Section seven paragraph two records the version context distinction.",
+            "heading_path": "7. Section Seven",
+            "block_index": 22
+          },
+          {
+            "text": "Section eight paragraph one describes the eighth multi-section requirement.",
+            "heading_path": "8. Section Eight",
+            "block_index": 24
+          },
+          {
+            "text": "Section eight paragraph two records the partial state handling context.",
+            "heading_path": "8. Section Eight",
+            "block_index": 25
+          },
+          {
+            "text": "End of multi-section fixture.",
+            "heading_path": "8. Section Eight",
+            "block_index": 26
+          }
+        ],
+        "tables": [],
+        "images": []
+      }
+    },
+    "DOCX-PARTIAL": {
+      "format": "DOCX",
+      "style": "partial/unsupported content (embedded image)",
+      "file": "fixtures/DOCX-PARTIAL.docx",
+      "result": {
+        "locator_results": [
+          {
+            "type": "heading",
+            "expected_text": "Fixture Four - Partial Content",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "1. Extractable Text",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_text": "2. After Image",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "This text is extractable.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "Figure 1: image content is not machine-readable text.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_text": "This paragraph follows the image and is extractable.",
+            "matched": true
+          }
+        ],
+        "critical_total": 6,
+        "critical_matched": 6,
+        "critical_ok": true,
+        "headings_ok": true,
+        "tables_ok": true,
+        "partial_ok": true,
+        "images_detected": 1,
+        "repeatability_ok": true,
+        "structure_ok": true,
+        "fixture_pass": true
+      },
+      "extraction_snapshot": {
+        "headings": [
+          {
+            "level": 1,
+            "text": "Fixture Four - Partial Content",
+            "block_index": 0
+          },
+          {
+            "level": 2,
+            "text": "1. Extractable Text",
+            "block_index": 1
+          },
+          {
+            "level": 2,
+            "text": "2. After Image",
+            "block_index": 5
+          }
+        ],
+        "paragraphs": [
+          {
+            "text": "This text is extractable.",
+            "heading_path": "1. Extractable Text",
+            "block_index": 2
+          },
+          {
+            "text": "Figure 1: image content is not machine-readable text.",
+            "heading_path": "1. Extractable Text",
+            "block_index": 4
+          },
+          {
+            "text": "This paragraph follows the image and is extractable.",
+            "heading_path": "2. After Image",
+            "block_index": 6
+          }
+        ],
+        "tables": [],
+        "images": [
+          {
+            "block_index": 3
+          }
+        ]
+      }
+    },
+    "PDF-F1": {
+      "format": "PDF",
+      "style": "straightforward text and heading structure",
+      "file": "fixtures/PDF-F1.pdf",
+      "result": {
+        "locator_results": [
+          {
+            "type": "heading",
+            "expected_page": 1,
+            "expected_text": "Fixture One - Straightforward Document",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 1,
+            "expected_text": "1. Purpose",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 1,
+            "expected_text": "2. Scope",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 1,
+            "expected_text": "3. Out of Scope",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "This fixture validates basic text and heading extraction for the quality platform.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "The scope includes requirement statements and business rules for a sample checkout flow.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "Production deployment and live application discovery are out of scope for this fixture.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "End of straightforward fixture.",
+            "matched": true
+          }
+        ],
+        "critical_total": 8,
+        "critical_matched": 8,
+        "critical_ok": true,
+        "page_count_ok": true,
+        "observed_pages": 1,
+        "headings_ok": true,
+        "tables_ok": true,
+        "table_rows_recovered": [],
+        "partial_ok": true,
+        "repeatability_ok": true,
+        "structure_ok": true,
+        "fixture_pass": true
+      },
+      "extraction_snapshot": {
+        "pages": [
+          "Fixture One - Straightforward Document 1. Purpose This fixture validates basic text and heading extraction for the quality platform. 2. Scope The scope includes requirement statements and business rules for a sample checkout flow. 3. Out of Scope Production deployment and live application discovery are out of scope for this fixture. End of straightforward fixture."
+        ]
+      }
+    },
+    "PDF-F2": {
+      "format": "PDF",
+      "style": "tables and structured content",
+      "file": "fixtures/PDF-F2.pdf",
+      "result": {
+        "locator_results": [
+          {
+            "type": "heading",
+            "expected_page": 1,
+            "expected_text": "Fixture Two - Structured Content",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 1,
+            "expected_text": "1. Overview",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "This fixture contains a table of requirements and expected handling.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "Table content must be extracted without losing row association.",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "Requirement ID",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "Description",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "Priority",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "REQ-001",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "User can add an item to the cart",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "High",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "REQ-002",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "User can remove an item from the cart",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "Medium",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "REQ-003",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "User can view the cart total",
+            "matched": true
+          },
+          {
+            "type": "table_cell",
+            "expected_page": 1,
+            "expected_text": "High",
+            "matched": true
+          }
+        ],
+        "critical_total": 16,
+        "critical_matched": 16,
+        "critical_ok": true,
+        "page_count_ok": true,
+        "observed_pages": 1,
+        "headings_ok": true,
+        "tables_ok": true,
+        "table_rows_recovered": [
+          {
+            "row": [
+              "Requirement ID",
+              "Description",
+              "Priority"
+            ],
+            "recovered_on_page_line": true
+          },
+          {
+            "row": [
+              "REQ-001",
+              "User can add an item to the cart",
+              "High"
+            ],
+            "recovered_on_page_line": true
+          },
+          {
+            "row": [
+              "REQ-002",
+              "User can remove an item from the cart",
+              "Medium"
+            ],
+            "recovered_on_page_line": true
+          },
+          {
+            "row": [
+              "REQ-003",
+              "User can view the cart total",
+              "High"
+            ],
+            "recovered_on_page_line": true
+          }
+        ],
+        "partial_ok": true,
+        "repeatability_ok": true,
+        "structure_ok": true,
+        "fixture_pass": true
+      },
+      "extraction_snapshot": {
+        "pages": [
+          "Fixture Two - Structured Content 1. Overview This fixture contains a table of requirements and expected handling. Requirement ID Description Priority REQ-001 User can add an item to High the cart REQ-002 User can remove an item Medium from the cart REQ-003 User can view the cart High total Table content must be extracted without losing row association."
+        ]
+      }
+    },
+    "PDF-F3": {
+      "format": "PDF",
+      "style": "longer multi-section document",
+      "file": "fixtures/PDF-F3.pdf",
+      "result": {
+        "locator_results": [
+          {
+            "type": "heading",
+            "expected_page": 1,
+            "expected_text": "Fixture Three - Multi-Section Document",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 1,
+            "expected_text": "1. Section One",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 1,
+            "expected_text": "2. Section Two",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 1,
+            "expected_text": "3. Section Three",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 1,
+            "expected_text": "4. Section Four",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 2,
+            "expected_text": "5. Section Five",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 2,
+            "expected_text": "6. Section Six",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 2,
+            "expected_text": "7. Section Seven",
+            "matched": true
+          },
+          {
+            "type": "heading",
+            "expected_page": 2,
+            "expected_text": "8. Section Eight",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "Section one paragraph one describes the first multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "Section one paragraph two records the expected source location behavior.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "Section two paragraph one describes the second multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "Section two paragraph two records the review independence context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "Section three paragraph one describes the third multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "Section three paragraph two records the traceability relationship context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "Section four paragraph one describes the fourth multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 1,
+            "expected_text": "Section four paragraph two records the coverage denominator context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 2,
+            "expected_text": "Section five paragraph one describes the fifth multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 2,
+            "expected_text": "Section five paragraph two records the risk treatment context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 2,
+            "expected_text": "Section six paragraph one describes the sixth multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 2,
+            "expected_text": "Section six paragraph two records the evidence locator context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 2,
+            "expected_text": "Section seven paragraph one describes the seventh multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 2,
+            "expected_text": "Section seven paragraph two records the version context distinction.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 2,
+            "expected_text": "Section eight paragraph one describes the eighth multi-section requirement.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 2,
+            "expected_text": "Section eight paragraph two records the partial state handling context.",
+            "matched": true
+          },
+          {
+            "type": "paragraph",
+            "expected_page": 2,
+            "expected_text": "End of multi-section fixture.",
+            "matched": true
+          }
+        ],
+        "critical_total": 26,
+        "critical_matched": 26,
+        "critical_ok": true,
+        "page_count_ok": true,
+        "observed_pages": 2,
+        "headings_ok": true,
+        "tables_ok": true,
+        "table_rows_recovered": [],
+        "partial_ok": true,
+        "repeatability_ok": true,
+        "structure_ok": true,
+        "fixture_pass": true
+      },
+      "extraction_snapshot": {
+        "pages": [
+          "Fixture Three - Multi-Section Document 1. Section One Section one paragraph one describes the first multi-section requirement. Section one paragraph two records the expected source location behavior. 2. Section Two Section two paragraph one describes the second multi-section requirement. Section two paragraph two records the review independence context. 3. Section Three Section three paragraph one describes the third multi-section requirement. Section three paragraph two records the traceability relationship context. 4. Section Four Section four paragraph one describes the fourth multi-section requirement. Section four paragraph two records the coverage denominator context.",
+          "5. Section Five Section five paragraph one describes the fifth multi-section requirement. Section five paragraph two records the risk treatment context. 6. Section Six Section six paragraph one describes the sixth multi-section requirement. Section six paragraph two records the evidence locator context. 7. Section Seven Section seven paragraph one describes the seventh multi-section requirement. Section seven paragraph two records the version context distinction. 8. Section Eight Section eight paragraph one describes the eighth multi-section requirement. Section eight paragraph two records the partial state handling context. End of multi-section fixture."
+        ]
+      }
+    },
+    "PDF-PARTIAL": {
+      "format": "PDF",
+      "style": "image-only PDF (no text layer)",
+      "file": "fixtures/PDF-PARTIAL.pdf",
+      "result": {
+        "locator_results": [],
+        "critical_total": 0,
+        "critical_matched": 0,
+        "critical_ok": true,
+        "page_count_ok": true,
+        "observed_pages": 1,
+        "headings_ok": true,
+        "tables_ok": true,
+        "table_rows_recovered": [],
+        "partial_ok": true,
+        "repeatability_ok": true,
+        "structure_ok": true,
+        "fixture_pass": true
+      },
+      "extraction_snapshot": {
+        "pages": [
+          ""
+        ]
+      }
+    }
+  },
+  "format_outcomes": {
+    "DOCX": {
+      "outcome": "PASS",
+      "limitations": []
+    },
+    "PDF": {
+      "outcome": "PASS_WITH_APPROVED_LIMITATIONS",
+      "limitations": [
+        "Table cell text can wrap across lines; extraction required a layout-aware column-slicing and continuation-line joining step. Results cover synthetic fixtures only; real-world PDF table layouts are not yet validated."
+      ]
+    }
+  }
+}

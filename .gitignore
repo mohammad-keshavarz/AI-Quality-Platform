@@ -1,0 +1,6 @@
+.freebuff/
+__pycache__/
+*.pyc
+.idea/
+.venv/
+.env

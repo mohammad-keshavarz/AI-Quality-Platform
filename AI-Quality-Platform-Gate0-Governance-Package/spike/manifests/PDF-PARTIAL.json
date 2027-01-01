@@ -1,0 +1,16 @@
+{
+  "fixture_id": "PDF-PARTIAL",
+  "format": "PDF",
+  "style": "image-only PDF (no text layer)",
+  "file": "fixtures/PDF-PARTIAL.pdf",
+  "sha256": "a3d2ae1b9a7eaa1e320e72bc3e3653a0f20b556f5918097ca98c77af20202d76",
+  "provenance": "Synthetic fixture authored for this spike. No personal, customer, or confidential data.",
+  "expected_pages": 1,
+  "expected_headings": [],
+  "expected_paragraphs": [],
+  "expected_tables": [],
+  "critical_locators": [],
+  "non_critical_locators": [],
+  "locator_sampling_note": "All locators are classified critical and checked exhaustively. No non-critical sampling is used.",
+  "unsupported_expectation": "Embedded image content is not machine-readable text. Expected handling: extract surrounding text and explicitly report the image as unsupported/partial; do not present image content as extracted."
+}

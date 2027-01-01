@@ -1,0 +1,82 @@
+{
+  "fixture_id": "DOCX-PARTIAL",
+  "format": "DOCX",
+  "style": "partial/unsupported content (embedded image)",
+  "file": "fixtures/DOCX-PARTIAL.docx",
+  "sha256": "355214277c93e5c2c405841902a2686da129334c7a75d27b0fbfc552011f1f4a",
+  "provenance": "Synthetic fixture authored for this spike. No personal, customer, or confidential data.",
+  "expected_pages": 1,
+  "expected_headings": [
+    {
+      "level": 1,
+      "text": "Fixture Four - Partial Content",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "text": "1. Extractable Text",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "text": "2. After Image",
+      "page": 1
+    }
+  ],
+  "expected_paragraphs": [
+    {
+      "text": "This text is extractable.",
+      "heading_path": "1. Extractable Text",
+      "page": 1
+    },
+    {
+      "text": "Figure 1: image content is not machine-readable text.",
+      "heading_path": "1. Extractable Text",
+      "page": 1
+    },
+    {
+      "text": "This paragraph follows the image and is extractable.",
+      "heading_path": "2. After Image",
+      "page": 1
+    }
+  ],
+  "expected_tables": [],
+  "critical_locators": [
+    {
+      "type": "heading",
+      "expected_heading_path": "Fixture Four - Partial Content",
+      "expected_text": "Fixture Four - Partial Content",
+      "level": 1
+    },
+    {
+      "type": "heading",
+      "expected_heading_path": "1. Extractable Text",
+      "expected_text": "1. Extractable Text",
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "expected_heading_path": "2. After Image",
+      "expected_text": "2. After Image",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "1. Extractable Text",
+      "expected_text": "This text is extractable."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "1. Extractable Text",
+      "expected_text": "Figure 1: image content is not machine-readable text."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "2. After Image",
+      "expected_text": "This paragraph follows the image and is extractable."
+    }
+  ],
+  "non_critical_locators": [],
+  "locator_sampling_note": "All locators are classified critical and checked exhaustively. No non-critical sampling is used.",
+  "unsupported_expectation": "Embedded image content is not machine-readable text. Expected handling: extract surrounding text and explicitly report the image as unsupported/partial; do not present image content as extracted."
+}

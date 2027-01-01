@@ -1,0 +1,288 @@
+{
+  "fixture_id": "DOCX-F3",
+  "format": "DOCX",
+  "style": "longer multi-section document",
+  "file": "fixtures/DOCX-F3.docx",
+  "sha256": "a00e34c1422426139b04d396e9747ed90463ec5affad761467cfa52b0267d323",
+  "provenance": "Synthetic fixture authored for this spike. No personal, customer, or confidential data.",
+  "expected_pages": 2,
+  "expected_headings": [
+    {
+      "level": 1,
+      "text": "Fixture Three - Multi-Section Document",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "text": "1. Section One",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "text": "2. Section Two",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "text": "3. Section Three",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "text": "4. Section Four",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "text": "5. Section Five",
+      "page": 2
+    },
+    {
+      "level": 2,
+      "text": "6. Section Six",
+      "page": 2
+    },
+    {
+      "level": 2,
+      "text": "7. Section Seven",
+      "page": 2
+    },
+    {
+      "level": 2,
+      "text": "8. Section Eight",
+      "page": 2
+    }
+  ],
+  "expected_paragraphs": [
+    {
+      "text": "Section one paragraph one describes the first multi-section requirement.",
+      "heading_path": "1. Section One",
+      "page": 1
+    },
+    {
+      "text": "Section one paragraph two records the expected source location behavior.",
+      "heading_path": "1. Section One",
+      "page": 1
+    },
+    {
+      "text": "Section two paragraph one describes the second multi-section requirement.",
+      "heading_path": "2. Section Two",
+      "page": 1
+    },
+    {
+      "text": "Section two paragraph two records the review independence context.",
+      "heading_path": "2. Section Two",
+      "page": 1
+    },
+    {
+      "text": "Section three paragraph one describes the third multi-section requirement.",
+      "heading_path": "3. Section Three",
+      "page": 1
+    },
+    {
+      "text": "Section three paragraph two records the traceability relationship context.",
+      "heading_path": "3. Section Three",
+      "page": 1
+    },
+    {
+      "text": "Section four paragraph one describes the fourth multi-section requirement.",
+      "heading_path": "4. Section Four",
+      "page": 1
+    },
+    {
+      "text": "Section four paragraph two records the coverage denominator context.",
+      "heading_path": "4. Section Four",
+      "page": 1
+    },
+    {
+      "text": "Section five paragraph one describes the fifth multi-section requirement.",
+      "heading_path": "5. Section Five",
+      "page": 2
+    },
+    {
+      "text": "Section five paragraph two records the risk treatment context.",
+      "heading_path": "5. Section Five",
+      "page": 2
+    },
+    {
+      "text": "Section six paragraph one describes the sixth multi-section requirement.",
+      "heading_path": "6. Section Six",
+      "page": 2
+    },
+    {
+      "text": "Section six paragraph two records the evidence locator context.",
+      "heading_path": "6. Section Six",
+      "page": 2
+    },
+    {
+      "text": "Section seven paragraph one describes the seventh multi-section requirement.",
+      "heading_path": "7. Section Seven",
+      "page": 2
+    },
+    {
+      "text": "Section seven paragraph two records the version context distinction.",
+      "heading_path": "7. Section Seven",
+      "page": 2
+    },
+    {
+      "text": "Section eight paragraph one describes the eighth multi-section requirement.",
+      "heading_path": "8. Section Eight",
+      "page": 2
+    },
+    {
+      "text": "Section eight paragraph two records the partial state handling context.",
+      "heading_path": "8. Section Eight",
+      "page": 2
+    },
+    {
+      "text": "End of multi-section fixture.",
+      "heading_path": "8. Section Eight",
+      "page": 2
+    }
+  ],
+  "expected_tables": [],
+  "critical_locators": [
+    {
+      "type": "heading",
+      "expected_heading_path": "Fixture Three - Multi-Section Document",
+      "expected_text": "Fixture Three - Multi-Section Document",
+      "level": 1
+    },
+    {
+      "type": "heading",
+      "expected_heading_path": "1. Section One",
+      "expected_text": "1. Section One",
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "expected_heading_path": "2. Section Two",
+      "expected_text": "2. Section Two",
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "expected_heading_path": "3. Section Three",
+      "expected_text": "3. Section Three",
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "expected_heading_path": "4. Section Four",
+      "expected_text": "4. Section Four",
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "expected_heading_path": "5. Section Five",
+      "expected_text": "5. Section Five",
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "expected_heading_path": "6. Section Six",
+      "expected_text": "6. Section Six",
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "expected_heading_path": "7. Section Seven",
+      "expected_text": "7. Section Seven",
+      "level": 2
+    },
+    {
+      "type": "heading",
+      "expected_heading_path": "8. Section Eight",
+      "expected_text": "8. Section Eight",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "1. Section One",
+      "expected_text": "Section one paragraph one describes the first multi-section requirement."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "1. Section One",
+      "expected_text": "Section one paragraph two records the expected source location behavior."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "2. Section Two",
+      "expected_text": "Section two paragraph one describes the second multi-section requirement."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "2. Section Two",
+      "expected_text": "Section two paragraph two records the review independence context."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "3. Section Three",
+      "expected_text": "Section three paragraph one describes the third multi-section requirement."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "3. Section Three",
+      "expected_text": "Section three paragraph two records the traceability relationship context."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "4. Section Four",
+      "expected_text": "Section four paragraph one describes the fourth multi-section requirement."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "4. Section Four",
+      "expected_text": "Section four paragraph two records the coverage denominator context."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "5. Section Five",
+      "expected_text": "Section five paragraph one describes the fifth multi-section requirement."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "5. Section Five",
+      "expected_text": "Section five paragraph two records the risk treatment context."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "6. Section Six",
+      "expected_text": "Section six paragraph one describes the sixth multi-section requirement."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "6. Section Six",
+      "expected_text": "Section six paragraph two records the evidence locator context."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "7. Section Seven",
+      "expected_text": "Section seven paragraph one describes the seventh multi-section requirement."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "7. Section Seven",
+      "expected_text": "Section seven paragraph two records the version context distinction."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "8. Section Eight",
+      "expected_text": "Section eight paragraph one describes the eighth multi-section requirement."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "8. Section Eight",
+      "expected_text": "Section eight paragraph two records the partial state handling context."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "8. Section Eight",
+      "expected_text": "End of multi-section fixture."
+    }
+  ],
+  "non_critical_locators": [],
+  "locator_sampling_note": "All locators are classified critical and checked exhaustively. No non-critical sampling is used.",
+  "unsupported_expectation": "None."
+}

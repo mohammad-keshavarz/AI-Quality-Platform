@@ -1,0 +1,148 @@
+{
+  "fixture_id": "DOCX-F2",
+  "format": "DOCX",
+  "style": "tables and structured content",
+  "file": "fixtures/DOCX-F2.docx",
+  "sha256": "a8183612b872e4bbdbcf7da36b62f7d5269767bec3b33bff783ae401cee22f94",
+  "provenance": "Synthetic fixture authored for this spike. No personal, customer, or confidential data.",
+  "expected_pages": 1,
+  "expected_headings": [
+    {
+      "level": 1,
+      "text": "Fixture Two - Structured Content",
+      "page": 1
+    },
+    {
+      "level": 2,
+      "text": "1. Overview",
+      "page": 1
+    }
+  ],
+  "expected_paragraphs": [
+    {
+      "text": "This fixture contains a table of requirements and expected handling.",
+      "heading_path": "1. Overview",
+      "page": 1
+    },
+    {
+      "text": "Table content must be extracted without losing row association.",
+      "heading_path": "1. Overview",
+      "page": 1
+    }
+  ],
+  "expected_tables": [
+    {
+      "heading_path": "1. Overview",
+      "headers": [
+        "Requirement ID",
+        "Description",
+        "Priority"
+      ],
+      "rows": [
+        [
+          "REQ-001",
+          "User can add an item to the cart",
+          "High"
+        ],
+        [
+          "REQ-002",
+          "User can remove an item from the cart",
+          "Medium"
+        ],
+        [
+          "REQ-003",
+          "User can view the cart total",
+          "High"
+        ]
+      ],
+      "page": 1
+    }
+  ],
+  "critical_locators": [
+    {
+      "type": "heading",
+      "expected_heading_path": "Fixture Two - Structured Content",
+      "expected_text": "Fixture Two - Structured Content",
+      "level": 1
+    },
+    {
+      "type": "heading",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "1. Overview",
+      "level": 2
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "This fixture contains a table of requirements and expected handling."
+    },
+    {
+      "type": "paragraph",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "Table content must be extracted without losing row association."
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "Requirement ID"
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "Description"
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "Priority"
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "REQ-001"
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "User can add an item to the cart"
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "High"
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "REQ-002"
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "User can remove an item from the cart"
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "Medium"
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "REQ-003"
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "User can view the cart total"
+    },
+    {
+      "type": "table_cell",
+      "expected_heading_path": "1. Overview",
+      "expected_text": "High"
+    }
+  ],
+  "non_critical_locators": [],
+  "locator_sampling_note": "All locators are classified critical and checked exhaustively. No non-critical sampling is used.",
+  "unsupported_expectation": "None."
+}

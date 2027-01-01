@@ -1,0 +1,28 @@
+{
+  "frozen_at": "2026-12-31",
+  "note": "Manifests and fixture hashes frozen before extraction execution.",
+  "fixtures": {
+    "DOCX-F1.docx": "56d78cff4c5b25b8e6119165843ebf9070743ba3a039160139344922793491ff",
+    "DOCX-F2.docx": "a8183612b872e4bbdbcf7da36b62f7d5269767bec3b33bff783ae401cee22f94",
+    "DOCX-F3.docx": "a00e34c1422426139b04d396e9747ed90463ec5affad761467cfa52b0267d323",
+    "DOCX-PARTIAL.docx": "355214277c93e5c2c405841902a2686da129334c7a75d27b0fbfc552011f1f4a",
+    "PDF-F1-src.docx": "56d78cff4c5b25b8e6119165843ebf9070743ba3a039160139344922793491ff",
+    "PDF-F1.pdf": "4583c9eb29e39b4c65f54d38f0517de1a3fb4673a7f852586c79d793d35367f1",
+    "PDF-F2-src.docx": "a8183612b872e4bbdbcf7da36b62f7d5269767bec3b33bff783ae401cee22f94",
+    "PDF-F2.pdf": "44b024fd571e952d3c997d162b309ce74426b33b1c4b94350852ddb0fd6ca09c",
+    "PDF-F3-src.docx": "a00e34c1422426139b04d396e9747ed90463ec5affad761467cfa52b0267d323",
+    "PDF-F3.pdf": "c45826de4efc4855a2a7f84888476466db4e50b6897894162daad531ba78f3a9",
+    "PDF-PARTIAL-src.docx": "04b085c0de2867d579ede087f75cafb223c733987662f2100887f4ab5f282f93",
+    "PDF-PARTIAL.pdf": "a3d2ae1b9a7eaa1e320e72bc3e3653a0f20b556f5918097ca98c77af20202d76"
+  },
+  "manifests": {
+    "DOCX-F1.json": "365ce9d6dbe88432f86bf53483c16900c2fe3fc5b5631e6c12ef438cca9d3750",
+    "DOCX-F2.json": "af8a2af65fa8530c0355a863f4988a30080337afd23ffda225578be21dcc1c50",
+    "DOCX-F3.json": "6e24ab48fbcb9eeddc327e3b39a50b4ef1d2e42c8e5fec923b6b46e499d67426",
+    "DOCX-PARTIAL.json": "503a1940420ba4b79698bcd5da0e400c394b50363d780119d3e3f0fbc77a5030",
+    "PDF-F1.json": "a77b41559c3d2ada19ef4f15fec5f7894ee8adb59b52bef745ba59b9cbfb1d47",
+    "PDF-F2.json": "d2b2d0c93adc57c114d57eae547db4b86e5d8c307e25ab577159cc77265c3892",
+    "PDF-F3.json": "ea09c8062513b6068675ed2d30a0e9151eab2680db7e5089244ea3627486429e",
+    "PDF-PARTIAL.json": "7a5cce8ceb176961518dd2963d4ed694436ce77c0e481a38a049b10eb28cb526"
+  }
+}
